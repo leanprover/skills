@@ -16,7 +16,7 @@ These skills help AI coding agents work effectively with Lean 4 code — writing
 | `mathlib-build` | Building Mathlib with appropriate verbosity settings |
 | `mathlib-pr` | PR conventions for Mathlib: labels, merge process, queueboard |
 | `mathlib-review` | Review guidelines for Mathlib PRs: tools, attributes, style checks |
-| `nightly-testing` | Understanding the Lean/Mathlib nightly testing infrastructure |
+| `mathlib-bump` | Adapting Mathlib to Lean changes in `downstream-lean4` and reviewing exports on the Mathlib bump branch |
 
 ## Installation
 

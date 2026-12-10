@@ -1,9 +1,9 @@
 ---
-name: nightly-testing
-description: Trace Lean changes through downstream-lean4 and the Mathlib bump branch. Use for Lean PR adaptations, Mathlib toolchain bumps, and nightly CI failures.
+name: mathlib-bump
+description: Trace Lean changes through downstream-lean4 to the Mathlib bump branch. Use for Mathlib toolchain bumps, Lean PR adaptations that affect Mathlib, and CI failures on the bump branch.
 ---
 
-# Nightly Testing
+# Mathlib toolchain bumps
 
 ## Test a Lean PR against Mathlib
 
