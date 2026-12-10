@@ -1,0 +1,6 @@
+repo: "https://github.com/leanprover/downstream-lean4.git"
+sha: "a2318dd86393196040ab1f98b3658183a8049d8b"
+prompt: |
+  My Lean PR breaks Mathlib. Where do I make the fix, and how do I get it tested with my Lean change?
+  Which repository and branch will Mathlib maintainers review the exported fix in for this release?
+description: "Trace a Lean PR adaptation to the configured Mathlib export target."
